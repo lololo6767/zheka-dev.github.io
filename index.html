@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b1220">
+<meta name="description" content="JEKA DEV — сайты, веб-приложения и Android-разработка. Портфолио проектов и услуги.">
+<title>JEKA DEV — разработка сайтов и приложений</title>
+<style>
+:root{--bg:#0b1220;--panel:#111c30;--panel2:#15233b;--text:#eef4ff;--muted:#a9b8d0;--blue:#58a6ff;--cyan:#5eead4;--line:#263752;--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17345a 0,transparent 35%),var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#0b1220dd;backdrop-filter:blur(14px);border-bottom:1px solid #263752}
+.nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.5px}.logo{width:42px;height:42px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#2784e8,#5eead4);color:#071322;font-weight:950;font-size:20px}.links{display:flex;gap:24px;color:var(--muted);font-size:14px}.links a:hover{color:white}.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:12px;padding:8px 12px}
+.hero{padding:90px 0 70px;display:grid;grid-template-columns:1.2fr .8fr;gap:42px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--cyan);font-size:13px;font-weight:750;letter-spacing:1.4px;text-transform:uppercase}.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 15px var(--cyan)}h1{font-size:clamp(42px,6vw,72px);line-height:1.02;letter-spacing:-2.5px;margin:20px 0}h1 span{background:linear-gradient(90deg,var(--blue),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}.lead{max-width:620px;color:var(--muted);font-size:18px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;justify-content:center;align-items:center;padding:13px 20px;border-radius:14px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#3289ee,#42c6d6);color:#061322;border:0}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.hero-card{background:linear-gradient(145deg,#172943,#101a2d);border:1px solid #355071;border-radius:28px;padding:25px;box-shadow:0 25px 70px #0005;transform:rotate(1deg)}.window{display:flex;gap:7px;padding-bottom:18px;border-bottom:1px solid var(--line)}.window i{width:9px;height:9px;border-radius:50%;background:#65809e}.code{font:13px/1.9 ui-monospace,SFMono-Regular,Consolas,monospace;color:#c5d8f3;padding:22px 0 8px;white-space:pre-wrap}.code .c{color:#5eead4}.code .y{color:#f6cb75}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:18px}.stat{background:#0d192b;border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}.stat b{display:block;font-size:19px}.stat small{color:var(--muted)}
+section{padding:65px 0}.section-head{max-width:680px;margin-bottom:28px}.kicker{color:var(--cyan);font-weight:750;font-size:12px;letter-spacing:1.5px;text-transform:uppercase}h2{font-size:clamp(29px,4vw,42px);line-height:1.15;letter-spacing:-1px;margin:9px 0 12px}.sub{color:var(--muted);margin:0}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(150deg,var(--panel),#0f192a);border:1px solid var(--line);border-radius:var(--radius);padding:22px}.card h3{margin:12px 0 7px;font-size:19px}.card p{margin:0;color:var(--muted);font-size:14px}.ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#1b3657;color:var(--cyan);font-size:22px}.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:16px}.tag{font-size:11px;padding:5px 9px;border:1px solid #304762;border-radius:999px;color:#c8d8ee}
+.project{overflow:hidden;padding:0}.project-top{min-height:145px;padding:24px;display:flex;align-items:flex-end;background:linear-gradient(135deg,#173b63,#15233c)}.project:nth-child(2) .project-top{background:linear-gradient(135deg,#3b2865,#192745)}.project:nth-child(3) .project-top{background:linear-gradient(135deg,#15514f,#172c40)}.project-symbol{font-size:43px}.project-body{padding:21px}.project-body h3{margin:0 0 7px}.project-body p{margin:0;color:var(--muted);font-size:14px}.project-note{margin-top:13px;color:#91a9c8;font-size:12px}
+.price{font-size:25px;font-weight:850;margin:14px 0 5px;color:#d9f5ff}.price small{font-size:12px;color:var(--muted);font-weight:500}.list{padding:0;margin:15px 0 0;list-style:none;color:var(--muted);font-size:14px}.list li{padding:6px 0}.list li:before{content:"✓";color:var(--cyan);font-weight:900;margin-right:9px}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{border-top:2px solid #3b83c8;padding:17px 14px;background:#111c30;border-radius:0 0 15px 15px}.step b{color:var(--cyan);font-size:13px}.step h3{font-size:16px;margin:8px 0}.step p{font-size:13px;color:var(--muted);margin:0}
+.contact{background:linear-gradient(140deg,#142c49,#101b2e);border:1px solid #355071;border-radius:28px;padding:clamp(24px,5vw,45px);display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}.contact p{color:var(--muted)}.contact-box{background:#0c1728;border:1px solid var(--line);border-radius:17px;padding:18px}.contact-box strong{display:block;margin-bottom:6px}.contact-box span{font-size:13px;color:var(--muted)}
+footer{padding:28px 0 40px;color:#8397b3;font-size:13px;border-top:1px solid var(--line);margin-top:60px}.footer-row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.notice{border:1px solid #6c5730;background:#332a18;color:#f5dca6;padding:14px 16px;border-radius:14px;font-size:13px;margin-top:20px}
+
+.project-actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}
+.project-actions a{font-size:12px;padding:8px 11px;border-radius:10px;border:1px solid #355071;color:#d9eaff}
+.project-actions a:hover{background:#1b3657}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field.full{grid-column:1/-1}
+.field label{font-size:13px;color:#c5d5ea}
+.field input,.field select,.field textarea{width:100%;background:#0b1729;color:var(--text);border:1px solid #304762;border-radius:12px;padding:12px;font:inherit;outline:none}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue)}
+.field textarea{min-height:110px;resize:vertical}
+.form-help{font-size:12px;color:var(--muted);margin:0}
+.review-empty{border:1px dashed #45617f;background:#101d30;border-radius:17px;padding:20px;color:var(--muted);font-size:14px}
+.status-list{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.status-item{background:#111c30;border:1px solid var(--line);border-radius:16px;padding:16px}
+.status-num{font-size:12px;color:var(--cyan);font-weight:800}
+.status-item h3{font-size:15px;margin:7px 0}
+.status-item p{font-size:13px;color:var(--muted);margin:0}
+
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:65px}.hero-card{max-width:560px}.grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}.contact{grid-template-columns:1fr}.links{display:none;position:absolute;top:71px;left:0;right:0;background:#0b1220;padding:18px 22px;flex-direction:column;border-bottom:1px solid var(--line)}.links.open{display:flex}.menu{display:block}}
+@media(max-width:800px){.status-list{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.status-list{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}.hero{gap:28px}section{padding:48px 0}.process{grid-template-columns:1fr 1fr}.wrap{width:min(100% - 28px,1120px)}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home"><span class="logo">J</span><span>JEKA DEV</span></a>
+  <nav class="links" id="navlinks"><a href="#services">Услуги</a><a href="#projects">Портфолио</a><a href="#order">Заявка</a><a href="#reviews">Отзывы</a><a href="#status">Статус</a><a href="#prices">Цены</a><a href="#process">Как работаю</a><a href="#contact">Контакты</a></nav>
+  <button class="menu" id="menuBtn" aria-label="Открыть меню">Меню</button>
+</div></header>
+<main id="home">
+<div class="wrap hero">
+  <div>
+    <div class="eyebrow"><span class="dot"></span> Разработка сайтов и приложений</div>
+    <h1>Идеи превращаются <span>в приложения.</span></h1>
+    <p class="lead">Создаю понятные сайты, веб-приложения и Android-проекты. Помогаю превратить задачу в работающий цифровой продукт.</p>
+    <div class="actions"><a class="btn primary" href="#contact">Обсудить проект</a><a class="btn" href="#projects">Посмотреть работы</a></div>
+  </div>
+  <div class="hero-card">
+    <div class="window"><i></i><i></i><i></i></div>
+    <div class="code"><span class="c">const</span> studio = {
+  name: <span class="y">"JEKA DEV"</span>,
+  focus: [<span class="y">"Web"</span>, <span class="y">"Android"</span>],
+  approach: <span class="y">"Сначала задача — затем код"</span>,
+  status: <span class="c">"Готов к новым идеям"</span>
+};</div>
+    <div class="stats"><div class="stat"><b>Web</b><small>Сайты</small></div><div class="stat"><b>JS</b><small>Приложения</small></div><div class="stat"><b>Android</b><small>Мобильные</small></div></div>
+  </div>
+</div>
+
+<section id="services"><div class="wrap">
+  <div class="section-head"><div class="kicker">Услуги</div><h2>Чем могу помочь</h2><p class="sub">Небольшие и понятные проекты с согласованным объёмом работ.</p></div>
+  <div class="grid">
+    <article class="card"><div class="ico">⌘</div><h3>Сайт-визитка</h3><p>Страница о компании, специалисте или проекте: описание, услуги, контакты и кнопки связи.</p><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Адаптивность</span></div></article>
+    <article class="card"><div class="ico">▦</div><h3>Каталог и витрина</h3><p>Карточки товаров или услуг, категории, поиск и удобная структура.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Поиск</span><span class="tag">Каталог</span></div></article>
+    <article class="card"><div class="ico">✦</div><h3>Веб-приложение</h3><p>Тесты, калькуляторы, трекеры, формы и интерактивные инструменты.</p><div class="tags"><span class="tag">JavaScript</span><span class="tag">Интерактив</span></div></article>
+    <article class="card"><div class="ico">▣</div><h3>Android-прототип</h3><p>Простое мобильное приложение или прототип с согласованным набором функций.</p><div class="tags"><span class="tag">Kotlin</span><span class="tag">Android Studio</span></div></article>
+    <article class="card"><div class="ico">⚙</div><h3>Доработка сайта</h3><p>Исправление ошибок, улучшение интерфейса и добавление небольших возможностей.</p><div class="tags"><span class="tag">Исправления</span><span class="tag">Улучшения</span></div></article>
+    <article class="card"><div class="ico">↻</div><h3>Поддержка</h3><p>Небольшие обновления и помощь с развитием уже готового проекта.</p><div class="tags"><span class="tag">Обновления</span><span class="tag">Тестирование</span></div></article>
+  </div>
+</div></section>
+
+<section id="projects"><div class="wrap">
+  <div class="section-head"><div class="kicker">Портфолио</div><h2>Проекты и эксперименты</h2><p class="sub">Здесь представлены собственные учебные и демонстрационные проекты. </p></div>
+  <div class="grid">
+    <article class="card project"><div class="project-top"><div class="project-symbol">📐</div></div><div class="project-body"><h3>MathTrainer</h3><p>Математический тренажёр для школьников: темы, задания, проверка ответов и прогресс.</p><div class="tags"><span class="tag">Образование</span><span class="tag">Web</span></div><div class="project-note">Собственный проект
+</div><div class="project-actions"><a href="#contact">Обсудить похожий проект</a></div></div></article>
+    <article class="card project"><div class="project-top"><div class="project-symbol">🎮</div></div><div class="project-body"><h3>GameBox 175</h3><p>Каталог мини-игр с категориями, поиском и игровыми страницами.</p><div class="tags"><span class="tag">Игры</span><span class="tag">JavaScript</span></div><div class="project-note">Экспериментальный проект для Android.</div><div class="project-actions"><a href="#contact">Обсудить похожий проект</a></div></div></article>
+    <article class="card project"><div class="project-top"><div class="project-symbol">🤖</div></div><div class="project-body"><h3>JARVIS</h3><p>Экспериментальный голосовой помощник для Android с распознаванием команд.</p><div class="tags"><span class="tag">Kotlin</span><span class="tag">Android</span></div><div class="project-note">Технический эксперимент</div><div class="project-actions"><a href="#contact">Обсудить похожий проект</a></div></div></article>
+  </div>
+</div></section>
+
+
+<section id="order"><div class="wrap">
+  <div class="section-head"><div class="kicker">Новая задача</div><h2>Оставить заявку</h2><p class="sub">Заполни форму — почтовая программа подготовит письмо с описанием проекта. Отправка произойдёт только после твоего подтверждения.</p></div>
+  <div class="card">
+    <form id="orderForm" class="form-grid">
+      <div class="field"><label for="clientName">Как к вам обращаться</label><input id="clientName" name="clientName" maxlength="60" required placeholder="Имя или название организации"></div>
+      <div class="field"><label for="clientEmail">Контактная почта</label><input id="clientEmail" name="clientEmail" type="email" maxlength="100" required placeholder="name@example.com"></div>
+      <div class="field"><label for="projectType">Что нужно разработать</label><select id="projectType" name="projectType" required><option value="">Выберите тип проекта</option><option>Сайт-визитка</option><option>Каталог или витрина</option><option>Веб-приложение</option><option>Android-прототип</option><option>Доработка существующего проекта</option><option>Другое</option></select></div>
+      <div class="field"><label for="budget">Предполагаемый бюджет</label><select id="budget" name="budget"><option>Пока не определён</option><option>До 3 000 ₽</option><option>3 000–5 000 ₽</option><option>5 000–10 000 ₽</option><option>Более 10 000 ₽</option></select></div>
+      <div class="field full"><label for="projectDetails">Опишите задачу и нужные функции</label><textarea id="projectDetails" name="projectDetails" maxlength="1500" required placeholder="Что должно уметь приложение или какие разделы нужны на сайте?"></textarea></div>
+      <div class="field full"><p class="form-help"></p></div>
+      <div class="field full"><button class="btn primary" type="submit">Подготовить письмо</button><p class="form-help" id="formMessage" aria-live="polite">Откроется почтовое приложение с заполненным черновиком.</p></div>
+    </form>
+  </div>
+</div></section>
+
+<section id="reviews"><div class="wrap">
+  <div class="section-head"><div class="kicker">Обратная связь</div><h2>Отзывы клиентов</h2><p class="sub">Здесь будут опубликованы настоящие отзывы после завершённых заказов.</p></div>
+  <div class="review-empty"><strong>Первые отзывы скоро появятся.</strong><br>Пока заказов и подтверждённых отзывов нет — поэтому мы не размещаем вымышленные оценки. После завершения проекта можно добавить отзыв с разрешения автора.</div>
+</div></section>
+
+<section id="status"><div class="wrap">
+  <div class="section-head"><div class="kicker">Прозрачная работа</div><h2>Статус выполнения заказа</h2><p class="sub">Каждый заказ проходит понятные этапы. Текущий этап сообщается клиенту лично; эта схема показывает общий процесс и не является онлайн-трекером.</p></div>
+  <div class="status-list">
+    <article class="status-item"><div class="status-num">ЭТАП 01</div><h3>Заявка получена</h3><p>Уточняем задачу, цели и основные функции.</p></article>
+    <article class="status-item"><div class="status-num">ЭТАП 02</div><h3>Согласование</h3><p>Фиксируем объём, сроки, стоимость и условия.</p></article>
+    <article class="status-item"><div class="status-num">ЭТАП 03</div><h3>Разработка и тесты</h3><p>Создаём проект, проверяем функции и исправляем ошибки.</p></article>
+    <article class="status-item"><div class="status-num">ЭТАП 04</div><h3>Готово</h3><p>Передаём согласованный результат и инструкцию.</p></article>
+  </div>
+</div></section>
+
+<section id="prices"><div class="wrap">
+  <div class="section-head"><div class="kicker">Стоимость</div><h2>Ориентировочные цены</h2><p class="sub">Точная стоимость определяется после обсуждения задачи. Это стартовые ориентиры, а не публичная оферта.</p></div>
+  <div class="grid">
+    <article class="card"><div class="ico">⌘</div><h3>Сайт-визитка</h3><div class="price">от 2 000 ₽</div><p>Небольшая адаптивная страница.</p><ul class="list"><li>Один экран или несколько блоков</li><li>Информация и контакты</li><li>Мобильная версия</li></ul></article>
+    <article class="card"><div class="ico">✦</div><h3>Веб-приложение</h3><div class="price">от 4 000 ₽</div><p>Интерактивная программа в браузере.</p><ul class="list"><li>Согласованные функции</li><li>Интерфейс и логика</li><li>Проверка работы</li></ul></article>
+    <article class="card"><div class="ico">▣</div><h3>Android-прототип</h3><div class="price">от 5 000 ₽</div><p>Простое приложение или прототип.</p><ul class="list"><li>Один основной сценарий</li><li>Базовый интерфейс</li><li>Тестирование на устройстве</li></ul></article>
+  </div>
+  <div class="notice">Важно: цена не включает платный хостинг, домен, сторонние сервисы и дополнительные функции, если они отдельно не согласованы.</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+  <div class="section-head"><div class="kicker">Процесс</div><h2>Как проходит работа</h2><p class="sub">Понятные этапы помогают избежать недоразумений.</p></div>
+  <div class="process">
+    <div class="step"><b>01 / ЗАДАЧА</b><h3>Обсуждаем идею</h3><p>Что нужно сделать, кому это пригодится и какие функции обязательны.</p></div>
+    <div class="step"><b>02 / ПЛАН</b><h3>Согласуем объём</h3><p>Фиксируем стоимость, сроки, результат.</p></div>
+    <div class="step"><b>03 / РАЗРАБОТКА</b><h3>Создаю проект</h3><p>Показываю промежуточный результат и проверяю основные сценарии.</p></div>
+    <div class="step"><b>04 / РЕЗУЛЬТАТ</b><h3>Передаю работу</h3><p>Передаю согласованные файлы и краткую инструкцию по использованию.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <div class="contact">
+    <div><div class="kicker">Контакты</div><h2>Есть идея? Давайте обсудим.</h2><p>Опишите задачу: какой сайт или приложение нужно, какие функции важны и к какому сроку нужен результат.</p><a class="btn primary" href="mailto:pilipyuk.er@gmail.com?subject=Проект%20для%20JEKA%20DEV">Написать на почту</a></div>
+    <div class="contact-box"><strong>Контактная информация</strong><span>Для связи используется pilipyuk.er@gmail.com.</span><div class="notice"></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© <span id="year"></span> JEKA DEV. Портфолио разработчика.</span><span>Сайты · Веб-приложения · Android</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menu.addEventListener('click',()=>nav.classList.toggle('open'));
+
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+document.getElementById('orderForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  const data=new FormData(this);
+  const subject='Заявка на проект — JEKA DEV';
+  const body=[
+    'Новая заявка для JEKA DEV','',
+    'Имя: '+data.get('clientName'),
+    'Почта для ответа: '+data.get('clientEmail'),
+    'Тип проекта: '+data.get('projectType'),
+    'Бюджет: '+data.get('budget'),'',
+    'Описание задачи: '+data.get('projectDetails')
+  ].join('\n');
+  document.getElementById('formMessage').textContent='Подготовлен черновик письма. Проверьте его и отправьте  вручную.';
+  window.location.href='mailto:pilipyuk.er@gmail.com?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+});
+
+</script>
+</body>
+</html>
